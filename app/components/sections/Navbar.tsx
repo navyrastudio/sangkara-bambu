@@ -86,7 +86,7 @@ const Navbar: React.FC = () => {
               transition={{ duration: 0.2 }}
               className="md:hidden overflow-hidden"
             >
-              <div className="bg-white/95 backdrop-blur-sm rounded-lg border border-light-sage/30 divide-y divide-light-sage/20">
+              <div className="bg-white/95 backdrop-blur-sm rounded-lg border border-light-sage/30 divide-y divide-light-sage/20 mb-4">
                 {NAV_LINKS.map((link) => (
                   <Link
                     key={link.href}
